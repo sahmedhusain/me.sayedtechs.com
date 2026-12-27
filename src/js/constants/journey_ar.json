@@ -10,7 +10,7 @@
       "icon": "school-outline"
     },
     {
-      "title": "بكالوريوس هندسة كهربائية",
+      "title": "بكالوريوس العلوم في الهندسة الكهربائية",
       "institution": "جامعة البحرين",
       "location": "البحرين",
       "startDate": "2015-09-01",
@@ -19,14 +19,14 @@
       "icon": "school-outline"
     },
     {
-      "title": "مطور تطبيقات ويب (Full-Stack)",
+      "title": "الدبلوم الوطني العالي (HND) في هندسة البرمجيات المتكاملة - DevOps",
       "institution": "معهد ريبوت للبرمجة",
       "location": "البحرين",
       "startDate": "2024-03-01",
-      "endDate": "2026-09-30",
-      "description": "برنامج مكثف لسنتين ركزت فيه على تطوير مهاراتي في برمجة وبناء تطبيقات الويب كاملة.",
+      "endDate": "2026-12-31",
+      "description": "برنامج مكثف لسنتين ركزت فيه على هندسة البرمجيات المتكاملة وتخصص الـ DevOps.",
       "icon": "code-slash-outline",
-      "current": true
+      "current": false
     }
   ],
   "internships": [

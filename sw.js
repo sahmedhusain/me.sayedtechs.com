@@ -1,4 +1,4 @@
-const CACHE_NAME = 'me-spa-v9';
+const CACHE_NAME = 'me-spa-v10';
 const APP_SHELL = [
   './',
   './index.html',

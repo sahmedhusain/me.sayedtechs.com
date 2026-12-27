@@ -10,7 +10,7 @@
       "icon": "school-outline"
     },
     {
-      "title": "Bachelor of Science - BS, Electrical Engineering",
+      "title": "BSc in Electrical Engineering",
       "institution": "University of Bahrain",
       "location": "Bahrain",
       "startDate": "2015-09-01",
@@ -19,14 +19,14 @@
       "icon": "school-outline"
     },
     {
-      "title": "Professional and Specialized Skill Intensive 2-Year Program, Fullstack developer",
+      "title": "HND in Full-Stack Software Engineering - DevOps",
       "institution": "Reboot Coding Institute",
       "location": "Bahrain",
       "startDate": "2024-03-01",
-      "endDate": "2026-09-30",
-      "description": "Specialized program in full-stack development.",
+      "endDate": "2026-12-31",
+      "description": "Specialized program in full-stack software engineering and DevOps.",
       "icon": "code-slash-outline",
-      "current": true
+      "current": false
     }
   ],
   "internships": [

@@ -22,12 +22,20 @@
         "proficiency": 55
       },
       {
+        "name": "C",
+        "proficiency": 60
+      },
+      {
         "name": "C++",
         "proficiency": 50
       },
       {
-        "name": "Dart",
-        "proficiency": 40
+        "name": "PHP",
+        "proficiency": 65
+      },
+      {
+        "name": "Ruby",
+        "proficiency": 60
       },
       {
         "name": "HTML5",
@@ -64,11 +72,11 @@
       "GraphQL",
       "Apollo Client",
       "Vite",
-      "Flutter"
+      "Laravel"
     ],
     "testingAndCodeQuality": [
       "Jest",
-      "ESLint"
+      "Playwright"
     ],
     "networkingWebAndProtocols": [
       "REST APIs",
@@ -80,17 +88,17 @@
       "JWT"
     ],
     "softwareDevOpsAndTools": [
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "GCP",
       "Git",
       "GitHub",
-      "VS Code",
-      "PyCharm",
-      "Docker",
-      "Cloudflare",
-      "AWS",
       "Unix",
       "Bash",
+      "VS Code",
       "Postman",
-      "Figma",
       "Mermaid",
       "Markdown",
       "Xcode",
@@ -114,13 +122,9 @@
       "تعلم الآلة (Machine Learning)"
     ],
     "engineeringCadAndSimulation": [
-      "AutoCAD",
-      "ArchiCAD",
       "MATLAB",
-      "Circuit Verse",
-      "Everycircuit",
-      "SolidWorks",
-      "Fusion 360"
+      "AutoCAD",
+      "Everycircuit"
     ],
     "hardwareAndCoreEngineering": [
       "أنظمة إنذار ومكافحة الحريق",

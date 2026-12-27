@@ -1,13 +1,13 @@
 [
   {
-    "degree": "Full stack developer",
+    "degree": "HND in Full-Stack Software Engineering - DevOps",
     "institution": "Reboot Coding Institute",
     "location": "Bahrain",
-    "date": "March 2024 — September 2026",
+    "date": "March 2024 — December 2026",
     "sections": {
       "educationHighlights": [
         "Intensive 2-year program focused on modern web development technologies and software engineering practices.",
-        "Comprehensive curriculum covering full-stack development, system design, and industry-standard tools.",
+        "Comprehensive curriculum covering full-stack software engineering, DevOps practices, system design, and industry-standard tools.",
         "Hands-on projects and real-world applications building scalable web applications and systems."
       ],
       "activitiesAndSocieties": [
@@ -16,7 +16,7 @@
     }
   },
   {
-    "degree": "Bachelor of Science - BS, Electrical Engineering",
+    "degree": "BSc in Electrical Engineering",
     "institution": "University of Bahrain",
     "location": "Bahrain",
     "date": "June 2022",

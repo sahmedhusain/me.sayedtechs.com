@@ -57,7 +57,7 @@ function loadResources() {
 
   // Devicon for tech logos
   const devicon = document.createElement('link');
-  devicon.href = 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css';
+  devicon.href = 'https://cdn.jsdelivr.net/npm/devicon@2.17.0/devicon.min.css';
   devicon.rel = 'stylesheet';
   devicon.type = 'text/css';
   document.head.appendChild(devicon);
